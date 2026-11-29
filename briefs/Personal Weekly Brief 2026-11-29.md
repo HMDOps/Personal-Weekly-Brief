@@ -15,7 +15,7 @@
 - **Date:** Aqueduct Press, 2011; reissued by Tordotcom, February 2022
 - **Source:** Locus and the Tiptree Award announcement; Historical Novel Society review. Winner of the 2011 James Tiptree Jr. Award, the Otherwise Award and the Carl Brandon Kindred Award.
 - **Availability:** Check catalog
-- **Why for you:** Redwood, a Black Seminole woman, and Aidan, an Irish-Black man, travel from Georgia to Chicago at the turn of the twentieth century and into vaudeville and early film, carrying magic and a hunger to make their own images. It is the Black performance tradition imagined as a kind of power, and a lovely cousin to Hanging and Burning-era history without being grim for its own sake. Hairston is a playwright and professor, and the prose shows it.
+- **Why for you:** Redwood, a Black Seminole woman, and Aidan, an Irish-Black man, travel from Georgia to Chicago at the turn of the twentieth century and into vaudeville and early film, carrying magic and a hunger to make their own images. It is the Black performance tradition imagined as a kind of power,. Hairston is a playwright and professor,.
 - **Connects to:** Where the False Gods Dwell (10-15 brief), another story of Black artists building something on their own terms.
 
 ### 3. Yinka, Where Is Your Huzband?, Lizzie Damilola Blackburn
@@ -40,7 +40,7 @@
 - **Source:** Duke University Press / JSTOR; an unofficial PDF is hosted on Monoskop
 - **Availability:** Freely available online (via the open PDF; use JSTOR or your library for an authorized copy)
 - **Why for you:** Eshun, a British Ghanaian theorist who worked with the Black Audio Film Collective, argues that Afrofuturism is a program for recovering "counter-futures" created in a century hostile to Black projection. It is the academic backbone behind a lot of what you have been reading and watching. Dense in spots, but you can skim for the big claims.
-- **Connects to:** The Last Angel of History (10-15 brief, Eshun is a member of that collective's circle), and last week's "Africanfuturism Defined" for a second angle on the vocabulary.
+- **Connects to:** The Last Angel of History (10-15 brief), a film from the same British Black Audio Film Collective milieu Eshun wrote from, and last week's "Africanfuturism Defined" for a second angle on the vocabulary.
 
 ## Watch
 
